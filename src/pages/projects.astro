@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+
+const projects = [
+  {
+    title: '[PLACEHOLDER] Project One',
+    description:
+      '[PLACEHOLDER] A brief description of this project — what it is, who it serves, and why it matters.',
+  },
+  {
+    title: '[PLACEHOLDER] Project Two',
+    description:
+      '[PLACEHOLDER] A brief description of this project — what it is, who it serves, and why it matters.',
+  },
+  {
+    title: '[PLACEHOLDER] Project Three',
+    description:
+      '[PLACEHOLDER] A brief description of this project — what it is, who it serves, and why it matters.',
+  },
+  {
+    title: '[PLACEHOLDER] Project Four',
+    description:
+      '[PLACEHOLDER] A brief description of this project — what it is, who it serves, and why it matters.',
+  },
+];
+---
+
+<BaseLayout
+  title="Projects — Pete McPherson"
+  description="[PLACEHOLDER] Explore Pete McPherson's current projects — businesses, content, and communities he's building."
+>
+  <Header slot="header" currentPage="projects" />
+
+  <section class="section-spacing border-b border-black/10">
+    <div class="content-container">
+      <h1 class="text-4xl text-black sm:text-5xl">Projects</h1>
+      <p class="mt-6 max-w-2xl text-lg leading-relaxed text-black/70">
+        [PLACEHOLDER] A collection of ventures, brands, and initiatives Pete is currently working on.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-spacing border-b border-black/10">
+    <div class="content-container">
+      <div class="grid gap-8 sm:grid-cols-2">
+        {
+          projects.map((project) => (
+            <ProjectCard
+              title={project.title}
+              description={project.description}
+            />
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section-spacing">
+    <div class="content-container max-w-xl">
+      <NewsletterForm
+        id="projects-newsletter"
+        heading="Never Miss an Update"
+        description="[PLACEHOLDER] Subscribe to hear about new projects, launches, and behind-the-scenes content."
+      />
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>

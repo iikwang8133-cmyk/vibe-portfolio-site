@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+---
+
+<BaseLayout
+  title="Pete McPherson — Entrepreneur, Creator & Educator"
+  description="[PLACEHOLDER] Learn about Pete McPherson — his background, projects, and weekly newsletter. Join thousands of readers today."
+>
+  <Header slot="header" currentPage="home" />
+
+  <!-- Hero -->
+  <section class="section-spacing border-b border-black/10">
+    <div class="content-container">
+      <p class="font-heading text-sm font-bold uppercase tracking-[0.3em] text-accent">
+        [PLACEHOLDER] Weekly Newsletter
+      </p>
+      <h1 class="mt-4 max-w-3xl text-4xl leading-tight text-black sm:text-5xl lg:text-6xl">
+        [PLACEHOLDER] Pete McPherson
+      </h1>
+      <p class="mt-6 max-w-xl text-lg leading-relaxed text-black/70 sm:text-xl">
+        [PLACEHOLDER] Entrepreneur, creator, and educator helping people build meaningful work online.
+      </p>
+
+      <div class="mt-12 max-w-xl">
+        <NewsletterForm
+          heading="Get Pete's Weekly Newsletter"
+          description="[PLACEHOLDER] Actionable insights on business, creativity, and building a life you love — delivered every week."
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section-spacing">
+    <div class="content-container">
+      <div class="max-w-2xl">
+        <h2 class="text-2xl text-black sm:text-3xl">[PLACEHOLDER] What Pete Does</h2>
+        <p class="mt-6 text-base leading-relaxed text-black/70 sm:text-lg">
+          [PLACEHOLDER] Pete has spent years building businesses, creating content, and teaching others how to do the same. From podcasting to online courses to community building, his work spans multiple industries — always with a focus on helping real people get real results.
+        </p>
+        <p class="mt-4 text-base leading-relaxed text-black/70 sm:text-lg">
+          [PLACEHOLDER] Explore his current projects or dive into his story on the About page.
+        </p>
+        <a href="/projects" class="btn-secondary mt-10">
+          View Projects
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <Footer slot="footer" />
+</BaseLayout>

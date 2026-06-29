@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#f5f5f5"/>
+  <circle cx="200" cy="160" r="60" stroke="#000" stroke-width="2" fill="none"/>
+  <path d="M80 320 Q200 240 320 320" stroke="#000" stroke-width="2" fill="none"/>
+  <text x="200" y="370" text-anchor="middle" fill="#999" font-family="sans-serif" font-size="14">[PLACEHOLDER] Photo</text>
+</svg>

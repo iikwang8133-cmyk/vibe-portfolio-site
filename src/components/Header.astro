@@ -1,0 +1,46 @@
+---
+interface Props {
+  currentPage: 'home' | 'about' | 'projects';
+}
+
+const { currentPage } = Astro.props;
+
+const navItems = [
+  { href: '/', label: 'Home', id: 'home' as const },
+  { href: '/about', label: 'About', id: 'about' as const },
+  { href: '/projects', label: 'Projects', id: 'projects' as const },
+];
+---
+
+<header class="border-b border-black/10">
+  <div class="content-container flex items-center justify-between py-6">
+    <a
+      href="/"
+      class="font-heading text-xl font-bold uppercase tracking-widest text-black transition-colors hover:text-accent sm:text-2xl"
+      aria-label="Pete McPherson — Home"
+    >
+      Pete McPherson
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="flex items-center gap-6 sm:gap-10">
+        {
+          navItems.map((item) => (
+            <li>
+              <a
+                href={item.href}
+                class:list={[
+                  'nav-link',
+                  currentPage === item.id && 'nav-link-active',
+                ]}
+                aria-current={currentPage === item.id ? 'page' : undefined}
+              >
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</header>
